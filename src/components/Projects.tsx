@@ -7,6 +7,7 @@ import { More } from './More'
 
 // Layout for the full gallery: deliberately uneven, like a pinboard.
 const LAYOUT: Record<string, { span: string; variant: Variant; extra?: boolean }> = {
+  'decorate-your-shelf': { span: 'lg:col-span-12', variant: 'wide', extra: true },
   sundaybooth: { span: 'lg:col-span-7', variant: 'feature' },
   myfortune: { span: 'lg:col-span-5', variant: 'feature' },
   '3r-ai-lab': { span: 'lg:col-span-12', variant: 'wide', extra: true },
@@ -35,7 +36,7 @@ export function Projects() {
               Things I’ve built
             </h2>
             <p className="text-ink-soft text-lg mt-5 max-w-[50ch]">
-              Eight featured projects, and none of them look alike. Each card is dressed in its project’s own style. Open one for the full story: the
+              Nine featured projects, and none of them look alike. Each card is dressed in its project’s own style. Open one for the full story: the
               idea, the decisions, and what was hard.
             </p>
           </div>

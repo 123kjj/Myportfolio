@@ -119,7 +119,7 @@ export function Hero() {
             ))}
 
             <motion.figure
-              className="relative z-10 bg-white p-3 pb-14 rounded-[4px] shadow-[var(--shadow-lift)]"
+              className="relative z-10 bg-white p-3 pb-9 rounded-[4px] shadow-[var(--shadow-lift)]"
               variants={{
                 hidden: { opacity: 0, y: 30, rotate: 6 },
                 rest: { opacity: 1, y: 0, rotate: -3, transition: { duration: 0.9, ease, delay: 0.15 } },
@@ -134,9 +134,6 @@ export function Hero() {
                 height={960}
                 className="w-full aspect-[5/6] object-cover rounded-[2px]"
               />
-              <figcaption className="absolute bottom-3 left-0 right-0 text-center hand text-[1.65rem] text-ink">
-                kriti, mid-idea
-              </figcaption>
             </motion.figure>
 
             <div className="absolute -left-28 bottom-2 hidden xl:flex flex-col items-end text-ink-soft pointer-events-none">

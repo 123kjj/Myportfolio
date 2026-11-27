@@ -14,7 +14,7 @@ export const CATEGORIES: { id: Category | 'all'; label: string }[] = [
 ]
 
 /** Visual "material" each project card is dressed in — taken from the project's own world. */
-export type Skin = 'booth' | 'fortune' | 'journal' | 'docket' | 'ocean' | 'sprout' | 'stage' | 'note'
+export type Skin = 'shelf' | 'booth' | 'fortune' | 'journal' | 'docket' | 'ocean' | 'sprout' | 'stage' | 'note'
 
 export type Shot = { src: string; alt: string; caption: string }
 
@@ -46,6 +46,50 @@ export type Project = {
 const gh = (r: string) => `https://github.com/123kjj/${r}`
 
 export const PROJECTS: Project[] = [
+  {
+    slug: 'decorate-your-shelf',
+    name: 'Decorate Your Shelf',
+    repo: gh('Toyshelfapp'),
+    category: 'creative',
+    categoryLabel: 'Creative web',
+    skin: 'shelf',
+    tint: 'var(--color-peach)',
+    ink: '#B5523B',
+    tagline: 'A holiday shelf you fill with tiny toys and share with a link.',
+    blurb:
+      'Pick from ten little toys (a teddy, a dino, a nutcracker, snow globes and more), drag them onto a watercolor shelf, name it, then save it and send someone the link. A countdown ticks toward Christmas at the top.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'Drag & drop (mouse + touch)'],
+    built: 'Dec 2025',
+    commits: 14,
+    shots: [
+      { src: 'img/shelf.webp', alt: 'A watercolor holiday shelf with a teddy bear, dinosaur, reindeer, snow globes, a nutcracker and a tiny tree placed on it', caption: 'A decorated shelf. Every toy was clicked in and dragged into place.' },
+      { src: 'img/shelf-menu.webp', alt: 'The toy menu of ten toys under the shelf, with a shelf name box and Save and Share buttons', caption: 'The toy menu, plus naming, saving and sharing your shelf.' },
+    ],
+    overview:
+      'A small, cozy web app for the holidays: decorate your own shelf with toys and share it with friends and family.',
+    problem:
+      'A holiday card is something you just read. A shelf you decorate yourself, and that someone else can open and look at, is a more personal and playful way to send holiday cheer.',
+    built_what:
+      'A plain HTML, CSS and JavaScript app with a toy menu, drag-and-drop placement on a shelf illustration, saving to a Supabase database, share links, and a live Christmas countdown.',
+    features: [
+      'Ten toys to choose from: a teddy bear, dino, reindeer, crocodile, duck globe, Labubu, nutcracker, penguin, snow globe and tree',
+      'Click a toy to add it, then drag it anywhere. Works with a mouse and with touch',
+      'Name your shelf and save it. Toys and positions are stored in Supabase',
+      'Share button copies a link with your shelf’s id, so it opens exactly as you left it',
+      'A live countdown to Christmas',
+      'A variant (Decor_My_Shelf) adds messages on toys that unlock on Christmas Day',
+    ],
+    decisions: [
+      { title: 'No framework', body: 'Plain HTML, CSS and JavaScript (about 265 lines in total) kept it light and quick to build in a day.' },
+      { title: 'Save the layout, not a picture', body: 'Each shelf is stored as a list of toys with their x and y positions, so a shared link rebuilds the shelf and you can keep rearranging it.' },
+      { title: 'Shelves live in the URL', body: 'A shelf’s id goes in the link (?shelf=…), so sharing is just copying a URL. No accounts needed.' },
+    ],
+    challenges: [
+      { title: 'Dragging on phones too', body: 'Mouse and touch events behave differently, so the drag code handles both and tracks where you grabbed the toy so it doesn’t jump.' },
+      { title: 'Loading a shared shelf', body: 'When a link has a shelf id, the app fetches it from Supabase and recreates every toy at its saved position.' },
+    ],
+    annotation: 'merry & bright ❄',
+  },
   {
     slug: 'sundaybooth',
     name: 'Sunday Booth',

@@ -7,9 +7,9 @@ import { Reveal } from './Reveal'
 // Chronological, from first commit dates.
 const TIMELINE: { when: string; slug?: string; ext?: string; what: string }[] = [
   { when: 'Aug 2025', slug: 'tmt', what: 'First Python + Streamlit app, for teachers' },
-  { when: 'Dec 2025', ext: 'Holiday mini-apps', what: 'Jingle Mingle, Shelfie Shenanigans and Decorate Your Shelf in plain HTML/CSS/JS' },
+  { when: 'Dec 2025', slug: 'decorate-your-shelf', what: 'Drag-and-drop holiday shelf with saving and share links' },
   { when: 'Jun – Jul 2026', slug: 'spotlightly', what: 'First full-stack app: auth, database, moderation, email' },
-  { when: 'Jul 2026', ext: 'ReMade & Memory Jar', what: 'An app for the Congressional App Challenge, and a map of shared memories' },
+  { when: 'Jul 2026', ext: 'ReMade', what: 'A reuse-project app built for the Congressional App Challenge' },
   { when: 'Sep 2026', slug: '3rai', what: 'Recycling helper with AI image analysis' },
   { when: 'Oct 2026', slug: 'phishcheck', what: 'Built for the Future Innovators Hackathon' },
   { when: 'Oct 2026', slug: 'pumpkin-court', what: 'Game engine + rule-based language parsing' },

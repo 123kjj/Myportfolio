@@ -61,7 +61,7 @@ export const SKILLS: { group: string; note: string; tint: string; items: { name:
     tint: 'var(--color-lavender)',
     items: [
       { name: 'TypeScript', where: 'Sunday Booth, Pumpkin Court, Spotlightly, 3R' },
-      { name: 'JavaScript', where: 'PhishCheck, Fortune Shop' },
+      { name: 'JavaScript', where: 'PhishCheck, Fortune Shop, Decorate Your Shelf' },
       { name: 'Python', where: 'TMT, Fortune Shop tooling' },
       { name: 'HTML & CSS', where: 'everything, plus plain HTML/CSS/JS sites' },
     ],
@@ -84,12 +84,12 @@ export const SKILLS: { group: string; note: string; tint: string; items: { name:
     note: 'making it real',
     tint: 'var(--color-sage)',
     items: [
-      { name: 'Firebase Auth', where: 'Spotlightly, 3R, Memory Jar' },
+      { name: 'Firebase Auth', where: 'Spotlightly, 3R' },
       { name: 'Cloud Firestore + security rules', where: 'Spotlightly, 3R' },
       { name: 'Next.js API routes', where: 'Spotlightly, 3R AI' },
       { name: 'Resend (email)', where: 'Spotlightly' },
+      { name: 'Supabase', where: 'Decorate Your Shelf' },
       { name: 'Gemini API', where: '3R AI' },
-      { name: 'Google Maps API', where: 'Memory Jar' },
       { name: 'Streamlit', where: 'TMT' },
     ],
   },
@@ -99,6 +99,7 @@ export const SKILLS: { group: string; note: string; tint: string; items: { name:
     tint: 'var(--color-butter)',
     items: [
       { name: 'Canvas 2D', where: 'Sunday Booth filters & stickers' },
+      { name: 'Drag & drop (mouse + touch)', where: 'Decorate Your Shelf' },
       { name: 'getUserMedia + MediaRecorder', where: 'Sunday Booth' },
       { name: 'Web Audio (synthesized sound)', where: 'Sunday Booth, Fortune Shop' },
       { name: 'Web Crypto (PBKDF2)', where: 'Fortune Shop' },
@@ -134,10 +135,7 @@ export const SKILLS: { group: string; note: string; tint: string; items: { name:
 // Smaller projects from the rest of the GitHub profile (checked Nov 2026).
 export const MORE = [
   { name: 'ReMade', when: 'Jul 2026', repo: 'https://github.com/123kjj/remade', body: 'Built for the Congressional App Challenge. Scan an object, answer a short quiz, get a reuse project with a step-by-step tutorial. Runs on a mock AI layer so it demos offline.', stack: 'Next.js, React, TypeScript', tint: 'var(--color-sage)' },
-  { name: 'Memory Jar', when: 'Jul 2026', repo: 'https://github.com/123kjj/memory-jar', body: 'Save memories pinned to real places, with photos, vibes, private or public sharing, and groups.', stack: 'Next.js, Firebase, Google Maps', tint: 'var(--color-lavender)' },
   { name: 'Odoraa website', when: 'Apr – Aug 2026', repo: 'https://github.com/123kjj/Odoraa', live: 'https://odoraa.com', body: 'Product site for a brand of reusable, solar-rechargeable odor eliminators.', stack: 'HTML, CSS, JavaScript', tint: 'var(--color-blue)' },
   { name: 'Kritical Technolabs website', when: 'Jul – Sep 2026', repo: 'https://github.com/123kjj/kriticaltechnolabs', live: 'https://kriticaltechnolabs.vercel.app', body: 'Site and catalog for a brand of tea-light candle accents.', stack: 'HTML, CSS', tint: 'var(--color-peach)' },
   { name: 'Jingle Mingle', when: 'Dec 2025', repo: 'https://github.com/123kjj/JingleMingle', body: 'A festive card creator: pick a card, write To and From, add stickers.', stack: 'HTML, CSS, JavaScript', tint: 'var(--color-pink)' },
-  { name: 'Shelfie Shenanigans', when: 'Dec 2025', repo: 'https://github.com/123kjj/Deck-My-Shelf.123', body: 'A message shelf: leave notes on a decorated shelf and share it with a link.', stack: 'HTML, CSS, JavaScript', tint: 'var(--color-butter)' },
-  { name: 'Decorate Your Shelf', when: 'Dec 2025', repo: 'https://github.com/123kjj/Toyshelfapp', body: 'Decorate a holiday shelf with toys, snow globes and a little tree.', stack: 'HTML, CSS, JavaScript', tint: 'var(--color-sage)' },
 ] as { name: string; when: string; repo: string; live?: string; body: string; stack: string; tint: string }[]

@@ -45,6 +45,21 @@ function Leaf({ className }: { className?: string }) {
 /** Frames the screenshot in the project's own material. */
 function Frame({ p, children }: { p: Project; children: ReactNode }) {
   switch (p.skin) {
+    case 'shelf':
+      return (
+        <div className="relative pb-7">
+          <div className="relative bg-white p-2.5 rounded-[6px] shadow-[var(--shadow-soft)]">{children}</div>
+          {/* a little wooden shelf the screenshot sits on */}
+          <div aria-hidden="true" className="absolute left-[-10px] right-[-10px] bottom-3 h-4 rounded-[5px] bg-[#F6DCC4] border-[1.5px] border-ink" />
+          <div aria-hidden="true" className="absolute left-[12%] bottom-[-8px] w-3.5 h-6 rounded-b-[6px] bg-[#E8A898] border-[1.5px] border-t-0 border-ink" />
+          <div aria-hidden="true" className="absolute right-[12%] bottom-[-8px] w-3.5 h-6 rounded-b-[6px] bg-[#E8A898] border-[1.5px] border-t-0 border-ink" />
+          <svg viewBox="0 0 40 24" className="absolute -top-3 left-6 w-11 h-7 z-10" aria-hidden="true">
+            <path d="M20 12C12 2 3 3 4 9s9 6 16 3c7 3 15 3 16-3s-8-7-16 3Z" fill="#E8A898" stroke="#282631" strokeWidth="1.3" strokeLinejoin="round" />
+            <path d="M20 12l-6 10M20 12l6 10" stroke="#282631" strokeWidth="1.3" strokeLinecap="round" />
+            <circle cx="20" cy="12" r="2.6" fill="#F6DCC4" stroke="#282631" strokeWidth="1.3" />
+          </svg>
+        </div>
+      )
     case 'booth':
       return (
         <div className="relative gingham p-3 sm:p-4 rounded-[10px] border border-pink-deep/30">

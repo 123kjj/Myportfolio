@@ -8,7 +8,7 @@ const ENJOY = [
     icon: Palette,
     title: 'Creative applications',
     body: 'Web apps with a strong mood, where the look is part of how it works.',
-    projects: [['Sunday Booth', 'sundaybooth'], ['Fortune Shop', 'myfortune'], ['Spotlightly', 'spotlightly']],
+    projects: [['Decorate Your Shelf', 'decorate-your-shelf'], ['Sunday Booth', 'sundaybooth'], ['Fortune Shop', 'myfortune'], ['Spotlightly', 'spotlightly']],
     tint: 'var(--color-pink)',
     rot: '-1.5deg',
   },
